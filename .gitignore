@@ -1,0 +1,29 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+
+# Vite / build
+dist/
+.env
+.env.*
+.vscode/
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Mac
+.DS_Store
+
+# Editor
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Misc
+coverage/
+*.tgz
